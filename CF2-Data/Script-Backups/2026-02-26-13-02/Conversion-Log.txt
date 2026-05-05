@@ -1,0 +1,105 @@
+Converting script [1 / 9]	[\Opsive\Shared\Input\PlayerInput.cs]
+	Fragments : 4
+		[ 0] : Line:  321	Other mod.	[Cursor.visible]
+		[ 1] : Line:  328	InputProperty touchCount          
+		[ 2] : Line:  328	InputMethod   GetTouch            	(0)
+		[ 3] : Line:  328	InputProperty mousePosition       
+
+Converting script [2 / 9]	[\Opsive\Shared\Input\StandaloneInput.cs]
+	Fragments : 10
+		[ 0] : Line:   28	InputMethod   GetButton           	(name)
+		[ 1] : Line:   30	InputMethod   GetButtonDown       	(name)
+		[ 2] : Line:   32	InputMethod   GetButtonUp         	(name)
+		[ 3] : Line:   41	InputMethod   GetButton           	(name)
+		[ 4] : Line:   43	InputMethod   GetButtonDown       	(name)
+		[ 5] : Line:   45	InputMethod   GetButtonUp         	(name)
+		[ 6] : Line:   60	InputMethod   GetAxis             	(name)
+		[ 7] : Line:   67	InputMethod   GetAxis             	(name)
+		[ 8] : Line:   80	InputMethod   GetAxisRaw          	(name)
+		[ 9] : Line:   86	InputMethod   GetAxisRaw          	(name)
+
+Converting script [3 / 9]	[\Opsive\Shared\Input\UnityInput.cs]
+	Fragments : 23
+		[ 0] : Line:   41	Other mod.	[Cursor.visible]
+		[ 1] : Line:   42	Other mod.	[Cursor.lockState]
+		[ 2] : Line:   43	Other mod.	[Cursor.visible]
+		[ 3] : Line:   44	Other mod.	[Cursor.visible]
+		[ 4] : Line:   45	Other mod.	[Cursor.lockState]
+		[ 5] : Line:   46	Other mod.	[Cursor.visible]
+		[ 6] : Line:   89	Other mod.	[Cursor.lockState]
+		[ 7] : Line:   90	Other mod.	[Cursor.visible]
+		[ 8] : Line:  166	InputMethod   GetKeyDown          	(KeyCode.Escape)
+		[ 9] : Line:  167	Other mod.	[Cursor.lockState]
+		[10] : Line:  168	Other mod.	[Cursor.visible]
+		[11] : Line:  172	Other mod.	[Cursor.visible]
+		[12] : Line:  172	InputMethod   GetKeyDown          	(KeyCode.Mouse0)
+		[13] : Line:  172	InputMethod   GetKeyDown          	(KeyCode.Mouse1)
+		[14] : Line:  173	Other mod.	[Cursor.lockState]
+		[15] : Line:  174	Other mod.	[Cursor.visible]
+		[16] : Line:  181	Other mod.	[Cursor.visible]
+		[17] : Line:  182	Other mod.	[Cursor.lockState]
+		[18] : Line:  183	Other mod.	[Cursor.visible]
+		[19] : Line:  298	Other mod.	[Cursor.lockState]
+		[20] : Line:  299	Other mod.	[Cursor.visible]
+		[21] : Line:  312	Other mod.	[Cursor.lockState]
+		[22] : Line:  313	Other mod.	[Cursor.visible]
+
+Converting script [4 / 9]	[\Opsive\UltimateCharacterController\Demo\Scripts\DemoManager.cs]
+	Fragments : 7
+		[ 0] : Line:  257	Other mod.	[Cursor.lockState]
+		[ 1] : Line:  258	Other mod.	[Cursor.visible]
+		[ 2] : Line:  287	Other mod.	[Cursor.lockState]
+		[ 3] : Line:  288	Other mod.	[Cursor.visible]
+		[ 4] : Line:  313	Other mod.	[Cursor.visible]
+		[ 5] : Line:  485	Other mod.	[Cursor.lockState]
+		[ 6] : Line:  486	Other mod.	[Cursor.visible]
+
+Converting script [5 / 9]	[\Opsive\UltimateCharacterController\Demo\Scripts\MovementTypeSwitcher.cs]
+	Fragments : 1
+		[ 0] : Line:   69	InputMethod   GetKeyDown          	(m_SwitchKeycode)
+
+Converting script [6 / 9]	[\Opsive\UltimateCharacterController\Scripts\UI\CrosshairsMonitor.cs]
+	Fragments : 1
+		[ 0] : Line:  244	Other mod.	[Cursor.visible]
+
+Converting script [7 / 9]	[\Opsive\UltimateCharacterController\Demo\Scripts\Car\CarUserControl.cs]
+	Fragments : 3
+		[ 0] : Line:   20	InputMethod   GetAxis             	("Horizontal")
+		[ 1] : Line:   21	InputMethod   GetAxis             	("Vertical")
+		[ 2] : Line:   22	InputMethod   GetAxis             	("Jump")
+
+Converting script [8 / 9]	[\Opsive\UltimateCharacterController\Demo\Scripts\UI\ToggleControlHelp.cs]
+	Fragments : 8
+		[ 0] : Line:   80	Other mod.	[Cursor.lockState]
+		[ 1] : Line:   81	Other mod.	[Cursor.visible]
+		[ 2] : Line:  104	InputMethod   GetKeyDown          	(KeyCode.Escape)
+		[ 3] : Line:  110	Other mod.	[Cursor.lockState]
+		[ 4] : Line:  111	Other mod.	[Cursor.visible]
+		[ 5] : Line:  112	InputMethod   GetKeyDown          	(m_EnableKeyCode)
+		[ 6] : Line:  112	InputMethod   GetKeyDown          	(KeyCode.Joystick1Button6)
+		[ 7] : Line:  117	Other mod.	[Cursor.visible]
+
+Converting script [9 / 9]	[\Opsive\UltimateCharacterController\Demo\Scripts\UI\UIZone.cs]
+	Fragments : 7
+		[ 0] : Line:   73	Other mod.	[Cursor.visible]
+		[ 1] : Line:   79	Other mod.	[Cursor.lockState]
+		[ 2] : Line:   80	Other mod.	[Cursor.visible]
+		[ 3] : Line:  106	Other mod.	[Cursor.lockState]
+		[ 4] : Line:  107	Other mod.	[Cursor.visible]
+		[ 5] : Line:  147	Other mod.	[Cursor.lockState]
+		[ 6] : Line:  148	Other mod.	[Cursor.visible]
+
+
+9 scripts modified!
+Overwriting actual scripts...
+	[0 / 9] from  [E:/Rizwan Projects/UFPS Built in/CF2-Data/Script-Backups/2026-02-26-13-02\Assets-After/\Opsive\Shared\Input\PlayerInput.cs] to [E:/Rizwan Projects/UFPS Built in/Assets/\Opsive\Shared\Input\PlayerInput.cs]
+	[1 / 9] from  [E:/Rizwan Projects/UFPS Built in/CF2-Data/Script-Backups/2026-02-26-13-02\Assets-After/\Opsive\Shared\Input\StandaloneInput.cs] to [E:/Rizwan Projects/UFPS Built in/Assets/\Opsive\Shared\Input\StandaloneInput.cs]
+	[2 / 9] from  [E:/Rizwan Projects/UFPS Built in/CF2-Data/Script-Backups/2026-02-26-13-02\Assets-After/\Opsive\Shared\Input\UnityInput.cs] to [E:/Rizwan Projects/UFPS Built in/Assets/\Opsive\Shared\Input\UnityInput.cs]
+	[3 / 9] from  [E:/Rizwan Projects/UFPS Built in/CF2-Data/Script-Backups/2026-02-26-13-02\Assets-After/\Opsive\UltimateCharacterController\Demo\Scripts\DemoManager.cs] to [E:/Rizwan Projects/UFPS Built in/Assets/\Opsive\UltimateCharacterController\Demo\Scripts\DemoManager.cs]
+	[4 / 9] from  [E:/Rizwan Projects/UFPS Built in/CF2-Data/Script-Backups/2026-02-26-13-02\Assets-After/\Opsive\UltimateCharacterController\Demo\Scripts\MovementTypeSwitcher.cs] to [E:/Rizwan Projects/UFPS Built in/Assets/\Opsive\UltimateCharacterController\Demo\Scripts\MovementTypeSwitcher.cs]
+	[5 / 9] from  [E:/Rizwan Projects/UFPS Built in/CF2-Data/Script-Backups/2026-02-26-13-02\Assets-After/\Opsive\UltimateCharacterController\Scripts\UI\CrosshairsMonitor.cs] to [E:/Rizwan Projects/UFPS Built in/Assets/\Opsive\UltimateCharacterController\Scripts\UI\CrosshairsMonitor.cs]
+	[6 / 9] from  [E:/Rizwan Projects/UFPS Built in/CF2-Data/Script-Backups/2026-02-26-13-02\Assets-After/\Opsive\UltimateCharacterController\Demo\Scripts\Car\CarUserControl.cs] to [E:/Rizwan Projects/UFPS Built in/Assets/\Opsive\UltimateCharacterController\Demo\Scripts\Car\CarUserControl.cs]
+	[7 / 9] from  [E:/Rizwan Projects/UFPS Built in/CF2-Data/Script-Backups/2026-02-26-13-02\Assets-After/\Opsive\UltimateCharacterController\Demo\Scripts\UI\ToggleControlHelp.cs] to [E:/Rizwan Projects/UFPS Built in/Assets/\Opsive\UltimateCharacterController\Demo\Scripts\UI\ToggleControlHelp.cs]
+	[8 / 9] from  [E:/Rizwan Projects/UFPS Built in/CF2-Data/Script-Backups/2026-02-26-13-02\Assets-After/\Opsive\UltimateCharacterController\Demo\Scripts\UI\UIZone.cs] to [E:/Rizwan Projects/UFPS Built in/Assets/\Opsive\UltimateCharacterController\Demo\Scripts\UI\UIZone.cs]
+
+Overwriting COMPLETED!

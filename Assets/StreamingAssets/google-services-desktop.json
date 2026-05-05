@@ -1,0 +1,31 @@
+{
+  "project_info": {
+    "project_number": "806853215363",
+    "project_id": "modern-war-strike",
+    "storage_bucket": "modern-war-strike.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:806853215363:ios:757ac23d0d3176190a47b6",
+        "android_client_info": {
+          "package_name": "com.ui.modern.war.strike.fps.warfare"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRDzaUJG8S6bHCW_E6hrv4dOIzpfVdHyw"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 0
+        },
+        "appinvite_service": {
+          "status": 1
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
